@@ -5,7 +5,7 @@ affiliation: Laboratoire de Météorologie Dynamique, ENS Paris
 date: 2026-12-14 14:00
 perso: https://mb-29.github.io/
 location: Room B2.19, Breguet
-hybrid:
+hybrid: https://teams.microsoft.com/meet/3718549715298140?p=BCfbwXHXWfMhlodXZz
 speakerdeck: 
 aside: true
 ---
