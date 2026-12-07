@@ -5,10 +5,8 @@ feature_image: "/assets/come-feat.jpg"
 
 # Where ?
 
-"Salle des séminaires", room C4.01 of L2S (stairs C, 4th floor).
-
 L2S — Laboratoire des Signaux et Systèmes<br/>
-CentraleSupélec, bât. Breget, Plateau du Moulon<br/>
+CentraleSupélec, bât. Breguet, Plateau du Moulon<br/>
 3 rue Joliot-Curie<br/>
 91190 Gif-sur-Yvette, France
 
@@ -23,14 +21,8 @@ CentraleSupélec, bât. Breget, Plateau du Moulon<br/>
 
 <!-- {% include figure.html image="/assets/plan_acces.gif" caption="Acces to L2S" %} -->
 
-# When ?
-
-Usually Friday morning at 11h00. 
-
-Café + croissant at 10h30 (when it's face-to-face).
 
 # Contact
 
-- [S³ email](mailto:seminaire.scube@l2s.centralesupelec.fr)
-- [François Orieux](https://pro.orieux.fr)
-- [Florent Bouchard](https://sites.google.com/view/florentbouchard/)
+- [Arshak Minasyan](mailto:arshak.minasyan@centralesupelec.fr)
+- [Florent Bouchard](mailto:florent.bouchard@centralesupelec.fr)
