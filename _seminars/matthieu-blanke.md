@@ -2,7 +2,7 @@
 title: "Stable probabilistic emulation of partially observed dynamical systems"
 speaker:  Matthieu Blanke
 affiliation: Laboratoire de Météorologie Dynamique, ENS Paris
-date: 2026-11-27 14:00
+date: 2026-12-14 14:00
 perso: https://mb-29.github.io/
 location: Room B2.19, Breguet
 hybrid:
